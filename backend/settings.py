@@ -71,11 +71,12 @@ WSGI_APPLICATION = 'backend.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'cafeteria_escolar',
+        'NAME': 'railway',
         'USER': 'root',
-        'PASSWORD': '',
-        'HOST': 'localhost',
-        'PORT': '3306',
+        'PASSWORD': 'JxBhVUxuBXEdREYNRZLrwqEuYQHKlMbo',
+        'HOST': 'zephyr.proxy.rlwy.net',
+        'PORT': '26879',
+        'DB':'railway'
     }
 }
 
